@@ -1,0 +1,121 @@
+{
+    "knee_recovery": {
+        "avoid_categories": [
+            "jumping",
+            "deep_loaded_squats",
+            "running"
+        ],
+        "caution_categories": [
+            "lunges",
+            "stairs",
+            "high_resistance_leg_work"
+        ],
+        "safe_categories": [
+            "gentle_mobility",
+            "supported_lower_body",
+            "general_recovery"
+        ],
+        "red_flags": [
+            "sharp_knee_pain",
+            "locking",
+            "swelling_increase"
+        ]
+    },
+    "shoulder_recovery": {
+        "avoid_categories": [
+            "overhead_loading",
+            "jerking_movements",
+            "extreme_external_rotation",
+            "contact_sport_risk"
+        ],
+        "caution_categories": [
+            "upper_body_strengthening",
+            "abduction",
+            "loaded_pressing"
+        ],
+        "safe_categories": [
+            "shoulder_rehab",
+            "gentle_mobility",
+            "controlled_upper_body"
+        ],
+        "red_flags": [
+            "instability",
+            "clicking",
+            "sharp_shoulder_pain"
+        ]
+    },
+    "cardiac_recovery": {
+        "avoid_categories": [
+            "high_intensity_interval_training",
+            "heavy_lifting"
+        ],
+        "caution_categories": [
+            "moderate_cardio",
+            "stairs"
+        ],
+        "safe_categories": [
+            "breathing",
+            "light_walking",
+            "low_intensity_cardio"
+        ],
+        "red_flags": [
+            "chest_pain",
+            "dizziness",
+            "shortness_of_breath"
+        ]
+    },
+    "arthritis": {
+        "avoid_categories": [
+            "high_impact",
+            "explosive_movements"
+        ],
+        "caution_categories": [
+            "deep_joint_loading"
+        ],
+        "safe_categories": [
+            "gentle_mobility",
+            "range_of_motion",
+            "general_recovery"
+        ],
+        "red_flags": [
+            "joint_swelling_spike",
+            "pain_flare"
+        ]
+    },
+    "copd": {
+        "avoid_categories": [
+            "high_intensity_cardio"
+        ],
+        "caution_categories": [
+            "stairs",
+            "continuous_exertion"
+        ],
+        "safe_categories": [
+            "paced_breathing",
+            "gentle_mobility",
+            "general_recovery"
+        ],
+        "red_flags": [
+            "breathlessness_at_rest",
+            "chest_tightness"
+        ]
+    },
+    "general_recovery": {
+        "avoid_categories": [
+            "max_effort_training"
+        ],
+        "caution_categories": [
+            "high_volume_workouts"
+        ],
+        "safe_categories": [
+            "general_recovery",
+            "light_strength",
+            "gentle_mobility"
+        ],
+        "red_flags": [
+            "pain_spike",
+            "dizziness",
+            "extreme_fatigue"
+        ]
+    }
+}

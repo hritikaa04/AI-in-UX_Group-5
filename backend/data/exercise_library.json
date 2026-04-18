@@ -1,0 +1,197 @@
+[
+    {
+        "name": "Seated Knee Extensions",
+        "safe_for": [
+            "gentle_mobility",
+            "supported_lower_body",
+            "general_recovery"
+        ],
+        "avoid_if": [],
+        "sets": "2-3",
+        "reps": "10-12",
+        "duration": "8 min",
+        "rest": "45 sec"
+    },
+    {
+        "name": "Light Walking",
+        "safe_for": [
+            "low_intensity_cardio",
+            "light_walking",
+            "general_recovery"
+        ],
+        "avoid_if": [],
+        "sets": "1",
+        "reps": "—",
+        "duration": "10-15 min",
+        "rest": "as needed"
+    },
+    {
+        "name": "Stretching",
+        "safe_for": [
+            "gentle_mobility",
+            "general_recovery",
+            "range_of_motion"
+        ],
+        "avoid_if": [],
+        "sets": "2",
+        "reps": "30 sec holds",
+        "duration": "6 min",
+        "rest": "20 sec"
+    },
+    {
+        "name": "Breathing Exercises",
+        "safe_for": [
+            "breathing",
+            "paced_breathing",
+            "general_recovery"
+        ],
+        "avoid_if": [],
+        "sets": "3",
+        "reps": "5 breaths",
+        "duration": "5 min",
+        "rest": "15 sec"
+    },
+    {
+        "name": "Supported Sit-to-Stand",
+        "safe_for": [
+            "supported_lower_body",
+            "light_strength",
+            "general_recovery"
+        ],
+        "avoid_if": [],
+        "sets": "2-3",
+        "reps": "8-10",
+        "duration": "7 min",
+        "rest": "45 sec"
+    },
+    {
+        "name": "Pendulum Swings",
+        "safe_for": [
+            "shoulder_rehab",
+            "gentle_mobility"
+        ],
+        "avoid_if": [],
+        "sets": "2",
+        "reps": "30 sec each direction",
+        "duration": "5 min",
+        "rest": "20 sec"
+    },
+    {
+        "name": "Scapular Retraction",
+        "safe_for": [
+            "shoulder_rehab",
+            "controlled_upper_body"
+        ],
+        "avoid_if": [],
+        "sets": "2-3",
+        "reps": "10-12",
+        "duration": "6 min",
+        "rest": "30 sec"
+    },
+    {
+        "name": "Wall-Assisted Shoulder Slides",
+        "safe_for": [
+            "shoulder_rehab",
+            "gentle_mobility"
+        ],
+        "avoid_if": [
+            "overhead_loading"
+        ],
+        "sets": "2",
+        "reps": "8-10",
+        "duration": "6 min",
+        "rest": "30 sec"
+    },
+    {
+        "name": "Isometric Shoulder External Rotation",
+        "safe_for": [
+            "shoulder_rehab",
+            "controlled_upper_body"
+        ],
+        "avoid_if": [
+            "extreme_external_rotation"
+        ],
+        "sets": "2",
+        "reps": "8 holds",
+        "duration": "5 min",
+        "rest": "30 sec"
+    },
+    {
+        "name": "Supported Shoulder Range-of-Motion Drill",
+        "safe_for": [
+            "shoulder_rehab",
+            "gentle_mobility"
+        ],
+        "avoid_if": [],
+        "sets": "2",
+        "reps": "8-10",
+        "duration": "6 min",
+        "rest": "30 sec"
+    },
+    {
+        "name": "Running",
+        "safe_for": [
+            "general_recovery"
+        ],
+        "avoid_if": [
+            "running"
+        ],
+        "sets": "1",
+        "reps": "—",
+        "duration": "15 min",
+        "rest": "—"
+    },
+    {
+        "name": "Jump Squats",
+        "safe_for": [
+            "general_recovery"
+        ],
+        "avoid_if": [
+            "jumping"
+        ],
+        "sets": "3",
+        "reps": "10",
+        "duration": "8 min",
+        "rest": "60 sec"
+    },
+    {
+        "name": "Heavy Squats",
+        "safe_for": [
+            "light_strength"
+        ],
+        "avoid_if": [
+            "deep_loaded_squats"
+        ],
+        "sets": "4",
+        "reps": "6-8",
+        "duration": "12 min",
+        "rest": "90 sec"
+    },
+    {
+        "name": "Overhead Press",
+        "safe_for": [
+            "controlled_upper_body"
+        ],
+        "avoid_if": [
+            "overhead_loading"
+        ],
+        "sets": "3",
+        "reps": "8-10",
+        "duration": "10 min",
+        "rest": "60 sec"
+    },
+    {
+        "name": "Plyometric Push-Up",
+        "safe_for": [
+            "controlled_upper_body"
+        ],
+        "avoid_if": [
+            "jerking_movements",
+            "contact_sport_risk"
+        ],
+        "sets": "3",
+        "reps": "6-8",
+        "duration": "8 min",
+        "rest": "75 sec"
+    }
+]
